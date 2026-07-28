@@ -1,0 +1,26 @@
+{
+  "name": "flashkart",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node node_modules/nodemon/bin/nodemon.js --exec \"node node_modules/ts-node/dist/bin.js\" server.ts",
+    "build": "node node_modules/typescript/bin/tsc",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "class-validator": "^0.14.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "ioredis": "^5.11.1",
+    "pg": "^8.12.0",
+    "reflect-metadata": "^0.2.2",
+    "typeorm": "^0.3.31",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.1",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
